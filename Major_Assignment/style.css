@@ -1,0 +1,317 @@
+
+    *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    html, body {    
+    width: 100%;
+    height: 100%;
+    font-family: 'Gilroy',sans-serif;
+    
+    margin: auto;
+    background: white;
+    }
+    header{
+        position: relative;
+    }
+    header nav .logo{
+        position: absolute;
+        padding: 20px 50px;
+        margin: 20px auto;
+        font-size: 30px;
+        font-family: 'Gilroy',sans-serif;
+        color: white;
+    }
+    header nav #menu{
+    position: absolute;
+    padding: 20px 50px; 
+    margin: 20px auto;
+    font-size: 30px;
+    color: white;
+    right: 0;
+    }
+    #menu a{
+    color: white;
+    text-decoration: none;
+    }
+
+
+    #hero{
+    background-image: url(./assests/main.avif);
+    background-size: cover;
+    background-position: center;
+    min-height: 96vh;
+    width: 97vw;
+    margin:15px auto;
+      display: flex;
+  flex-direction: column;
+  align-items: center;        /* horizontal center */
+  justify-content:center;    /* vertical center */
+  text-align: center;
+  gap: 10px;
+
+    }
+
+    #hero h1{
+    font-family: "Gilroy-Bold", sans-serif;
+    text-transform: uppercase;
+    font-size: 130px;
+    /* position: absolute;
+    top: 58%;
+    left: 50%;  
+    transform: translate(-50%, -50%); */
+    color: white;
+    }
+    #hero p{
+    font-family: "Gilroy-Light", sans-serif;
+    text-transform: uppercase;
+    font-size: 25px;    
+    /* position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%, -50%); */
+    color: white;
+    font-weight: 500;
+    margin-bottom: 10px;
+    }
+    #hero span{
+        display: block;
+        height: 6px;
+        width: 40px;
+        background-color: white;
+        /* position: absolute;
+        top: 74%;       
+        left: 50%;
+        transform: translate(-50%, -50%); */
+
+    }
+
+    main{
+        position: relative;
+    }
+
+    #featured{
+        min-height: 96vh;
+        width: 97vw;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: #F5F7F6;
+        position: relative;
+        overflow: hidden;
+    }
+
+    #featured h2{
+    font-family: "Gilroy-Light", sans-serif;
+    text-transform: uppercase;
+    font-size: 50px;
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    }
+    #featured span{
+    display: block;
+    height: 4px;
+    width: 80px;
+    background-color: black;
+    position: absolute;
+    top: 24%;
+    left: 45%;
+    transform: translate(-50%, -50%);
+    margin: 20px 60px;
+    }
+
+#featured #articles{
+
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items:end;
+    flex-wrap: wrap;
+    position: relative;
+    padding: 40px 0; 
+    gap: 30px;
+    
+}
+.card{
+
+    position: relative;
+    height: 60vh;
+    width: 40vmin;
+    overflow: hidden;
+    background-color: black;
+    box-shadow: 0 14px 39px -10px rgb(0, 0, 0);
+    
+
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    display: block;
+    
+}
+.card:hover img{
+    transform: scale(1.1);
+    transition: transform 0.5s ease-in-out;
+}
+
+.cardCover{
+    position: absolute;
+    width: 100%;
+    height: 40%;
+    background: white;
+    bottom: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    opacity: 70%;
+    
+}
+.cardCover .line{
+    display: block;
+    height: 2px;
+    width: 40px;
+    background-color: black;
+    margin-bottom: 10px;
+
+}
+.cardCover p{
+    
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+
+}
+#about{
+    height: 96vh;
+    width: 97vw;
+    margin: 20px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    
+}
+
+.bushImage{
+    width: 100%;
+    overflow: hidden;
+}
+.bushImage img{
+    height: 100%;
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+#about h2{
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 50px;
+    text-transform: uppercase;
+    text-align: center;
+    grid-column: 2;
+    grid-row: 1;
+    margin: 40px auto;
+    padding: 40px;
+
+}
+#about p{
+    grid-column: 2;
+    grid-row: 1;
+    line-height: 1.5;
+    text-align: center;
+    padding: 60px;
+    margin: 40px;
+    font-weight: 600;
+    font-size: 20px;
+    align-content: end;
+}
+#about .bar{
+    display: block;
+    height: 4px;
+    width: 80px;
+    background-color: black;
+    margin: 20px auto;
+}
+
+#subscribe{
+    height: 56vh;
+    width: 97vw;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #F5F7F6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+}
+#subscribe h2{
+    font-size: 50px;
+    text-transform: uppercase;
+    text-align: center;
+}
+#subscribe p{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+#subscribe input{
+    padding: 10px 80px;
+    width: 25vw;
+    height: 8vh;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+#subscribe button{
+
+    width: 10vw;
+    height: 6vh;
+    border: none;
+    outline: none;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#subscribe button:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    transition: 0.3s ease-in-out;
+}
+#subscribe input:focus{
+    border: 1px solid black;
+    transition: 0.3s ease-in-out;
+}
+
+footer{
+    height: 30vh;
+    width: 97vw;
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+footer a{
+    color: black;
+    text-decoration: none;
+    font-size: 30px;
+    padding: 10px;
+    margin: auto 10px;
+}
+footer a:hover{
+    color: royalblue;
+    border:1px solid black;
+
+    transition: 0.3s ease-in-out;
+}
